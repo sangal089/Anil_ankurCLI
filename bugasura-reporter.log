@@ -1,0 +1,6 @@
+[2026-06-30T18:20:16.568Z] Reporter initialized
+[2026-06-30T18:20:48.852Z] onTestEnd: "TC-1: Successful login with valid credentials" status=failed retry=0
+[2026-06-30T18:20:48.852Z] Queued bug for filing
+[2026-06-30T18:20:48.925Z] onExit: filing 1 bug(s)
+[2026-06-30T18:20:48.928Z] Fetching existing issues for duplicate check...
+[2026-06-30T18:20:49.437Z] Fetched 10 existing issues
