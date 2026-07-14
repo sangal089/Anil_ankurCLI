@@ -12,11 +12,9 @@ class LabTestsPage {
     for (let attempt = 1; attempt <= 3; attempt++) {
       try {
         await this.page.goto(url, { waitUntil, timeout });
-        await this.page.waitForTimeout(3000);
         return;
       } catch (e) {
         if (attempt === 3) throw e;
-        await this.page.waitForTimeout(3000 * attempt);
       }
     }
   }
@@ -32,13 +30,11 @@ class LabTestsPage {
       } else {
         await this.page.keyboard.press('Escape');
       }
-      await this.page.waitForTimeout(1000);
     }
 
     await this.labTestsNavLink.waitFor({ state: 'visible', timeout: 10000 });
     await this.labTestsNavLink.click();
     await this.page.waitForURL('**/labs', { timeout: 10000 });
-    await this.page.waitForTimeout(3000);
   }
 
   async clickFullBodyPackages() {
@@ -51,13 +47,11 @@ class LabTestsPage {
 
   async clickBookViaPhone() {
     await this.bookViaPhoneWidget.click();
-    await this.page.waitForTimeout(2000);
   }
 
   async searchTest(testName) {
     await this.searchInput.click();
     await this.searchInput.fill(testName);
-    await this.page.waitForTimeout(3000);
   }
 
   async getUrl() {

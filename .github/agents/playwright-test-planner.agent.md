@@ -25,6 +25,7 @@ tools:
   - playwright-test/planner_setup_page
   - playwright-test/planner_save_plan
 model: Claude Sonnet 4.6
+temperature: 0.2
 mcp-servers:
   playwright-test:
     type: stdio

@@ -14,6 +14,7 @@ tools:
   - playwright-test/test_list
   - playwright-test/test_run
 model: Claude Sonnet 4.6
+temperature: 0.1
 mcp-servers:
   playwright-test:
     type: stdio

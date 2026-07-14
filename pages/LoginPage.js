@@ -6,14 +6,14 @@ class LoginPage {
     this.passwordInput = page.locator('#inputPassword');
     this.signInButton = page.locator('button.btn-signIn');
     this.errorMessage = page.locator('.error.text-danger');
-    this.alertMessage = page.locator('[role="alert"]');
-    this.forgotPasswordLink = page.locator('a:has-text("Forgot your password?")');
+    this.alertMessage = page.getByRole('alert');
+    this.forgotPasswordLink = page.getByRole('link', { name: /forgot your password/i });
     this.dashboardUrl = '**/platform/**';
   }
 
   async goto() {
     await this.page.goto(this.url, { waitUntil: 'domcontentloaded', timeout: 30000 });
-    await this.page.waitForTimeout(2000);
+    await this.signInButton.waitFor({ state: 'visible', timeout: 10000 });
   }
 
   async enterUsername(username) {
@@ -58,11 +58,6 @@ class LoginPage {
 
   async waitForDashboard() {
     await this.page.waitForURL(this.dashboardUrl, { timeout: 15000 });
-    await this.page.waitForTimeout(3000);
-  }
-
-  async waitForResponse() {
-    await this.page.waitForTimeout(3000);
   }
 
   async isAlertVisible() {

@@ -23,6 +23,7 @@ tools:
   - playwright-test/generator_setup_page
   - playwright-test/generator_write_test
 model: Claude Sonnet 4.6
+Temperature: 0.2
 mcp-servers:
   playwright-test:
     type: stdio

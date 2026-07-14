@@ -14,7 +14,6 @@ test.describe('Login Page — Functional Tests', () => {
     test.setTimeout(60000);
     const loginPage = new LoginPage(page);
     await loginPage.login(VALID_USER.username, VALID_USER.password);
-    await page.waitForTimeout(3000);
     await expect(page).toHaveURL(/\/platform\//, { timeout: 20000 });
   });
 
@@ -22,7 +21,7 @@ test.describe('Login Page — Functional Tests', () => {
     test.setTimeout(30000);
     const loginPage = new LoginPage(page);
     await loginPage.login(VALID_USER.username, 'WrongPassword123');
-    await loginPage.waitForResponse();
+    await expect(loginPage.alertMessage).toBeVisible({ timeout: 10000 });
     const url = await loginPage.getCurrentUrl();
     expect(url).toContain('/login');
   });
@@ -32,16 +31,13 @@ test.describe('Login Page — Functional Tests', () => {
     const loginPage = new LoginPage(page);
     await loginPage.enterUsername('invalid-email');
     await loginPage.enterPassword('somepassword');
-    await page.waitForTimeout(500);
-    const enabled = await loginPage.isSignInButtonEnabled();
-    expect(enabled).toBe(false);
+    await expect(loginPage.signInButton).toBeDisabled({ timeout: 5000 });
   });
 
   test('TC-4: Login with empty fields', async ({ page }) => {
     test.setTimeout(30000);
     const loginPage = new LoginPage(page);
-    const enabled = await loginPage.isSignInButtonEnabled();
-    expect(enabled).toBe(false);
+    await expect(loginPage.signInButton).toBeDisabled({ timeout: 5000 });
   });
 
 });
