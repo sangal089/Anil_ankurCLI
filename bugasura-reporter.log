@@ -1,0 +1,42 @@
+[2026-06-30T18:20:16.568Z] Reporter initialized
+[2026-06-30T18:20:48.852Z] onTestEnd: "TC-1: Successful login with valid credentials" status=failed retry=0
+[2026-06-30T18:20:48.852Z] Queued bug for filing
+[2026-06-30T18:20:48.925Z] onExit: filing 1 bug(s)
+[2026-06-30T18:20:48.928Z] Fetching existing issues for duplicate check...
+[2026-06-30T18:20:49.437Z] Fetched 10 existing issues
+[2026-07-14T07:24:06.001Z] Reporter initialized
+[2026-07-14T07:24:29.888Z] onTestEnd: "Explore all fields, locators, and interactive elements" status=passed retry=0
+[2026-07-14T07:24:30.464Z] onExit: filing 0 bug(s)
+[2026-07-14T07:24:30.467Z] Fetching existing issues for duplicate check...
+[2026-07-14T07:24:31.155Z] Fetched 4 existing issues
+[2026-07-14T10:56:13.547Z] Reporter initialized
+[2026-07-14T10:56:37.487Z] onTestEnd: "TC-2: Successful account creation with required fields only" status=passed retry=0
+[2026-07-14T10:56:37.565Z] onTestEnd: "TC-1: Successful account creation with all fields" status=passed retry=0
+[2026-07-14T10:56:45.109Z] onTestEnd: "TC-4: Validation — invalid email format rejected by server" status=passed retry=0
+[2026-07-14T10:56:45.767Z] onTestEnd: "TC-3: Validation — empty required fields shows errors" status=passed retry=0
+[2026-07-14T10:56:50.287Z] onTestEnd: "TC-5: Validation — password mismatch rejected" status=passed retry=0
+[2026-07-14T10:56:51.715Z] onTestEnd: "TC-6: Validation — weak password rejected" status=passed retry=0
+[2026-07-14T10:56:56.783Z] onTestEnd: "TC-8: Navigation — sign in link redirects to login" status=passed retry=0
+[2026-07-14T10:56:57.876Z] onTestEnd: "TC-7: Validation — duplicate email rejected" status=passed retry=0
+[2026-07-14T10:57:03.401Z] onTestEnd: "TC-9: Navigation — status link opens status page" status=passed retry=0
+[2026-07-14T10:57:08.084Z] onTestEnd: "TC-10: Edge case — special characters in name fields handled gracefully" status=passed retry=0
+[2026-07-14T10:58:19.223Z] onTestEnd: "TC-1: Successful account creation with all fields" status=timedOut retry=0
+[2026-07-14T10:58:20.033Z] onTestEnd: "TC-2: Successful account creation with required fields only" status=timedOut retry=0
+[2026-07-14T10:58:40.143Z] onTestEnd: "TC-4: Validation — invalid email format rejected by server" status=passed retry=0
+[2026-07-14T10:58:47.384Z] onTestEnd: "TC-5: Validation — password mismatch rejected" status=passed retry=0
+[2026-07-14T10:58:49.403Z] onTestEnd: "TC-3: Validation — empty required fields shows errors" status=passed retry=0
+[2026-07-14T10:58:57.439Z] onTestEnd: "TC-7: Validation — duplicate email rejected" status=passed retry=0
+[2026-07-14T10:58:58.071Z] onTestEnd: "TC-6: Validation — weak password rejected" status=passed retry=0
+[2026-07-14T10:59:07.047Z] onTestEnd: "TC-9: Navigation — status link opens status page" status=passed retry=0
+[2026-07-14T10:59:07.940Z] onTestEnd: "TC-8: Navigation — sign in link redirects to login" status=passed retry=0
+[2026-07-14T10:59:16.650Z] onTestEnd: "TC-10: Edge case — special characters in name fields handled gracefully" status=passed retry=0
+[2026-07-14T10:59:37.014Z] onTestEnd: "TC-1: Successful account creation with all fields" status=passed retry=0
+[2026-07-14T10:59:37.435Z] onTestEnd: "TC-2: Successful account creation with required fields only" status=passed retry=0
+[2026-07-14T10:59:41.639Z] onTestEnd: "TC-3: Validation — empty required fields shows errors" status=passed retry=0
+[2026-07-14T10:59:45.490Z] onTestEnd: "TC-4: Validation — invalid email format rejected by server" status=passed retry=0
+[2026-07-14T10:59:47.379Z] onTestEnd: "TC-5: Validation — password mismatch rejected" status=passed retry=0
+[2026-07-14T10:59:50.780Z] onTestEnd: "TC-6: Validation — weak password rejected" status=passed retry=0
+[2026-07-14T10:59:54.928Z] onTestEnd: "TC-7: Validation — duplicate email rejected" status=passed retry=0
+[2026-07-14T10:59:56.206Z] onTestEnd: "TC-8: Navigation — sign in link redirects to login" status=passed retry=0
+[2026-07-14T11:00:02.637Z] onTestEnd: "TC-9: Navigation — status link opens status page" status=passed retry=0
+[2026-07-14T11:00:06.106Z] onTestEnd: "TC-10: Edge case — special characters in name fields handled gracefully" status=passed retry=0
